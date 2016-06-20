@@ -1,6 +1,7 @@
 ## Prerequisites
 
-- Windows Vista or higher, 64-bit version. 
+- Windows Vista or higher, 64-bit version.
+- You must install the [Windows 10 SDK](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk) (even if you don't have win10)
 - [Visual Studio 2015](https://www.visualstudio.com/en-us/downloads/download-visual-studio-vs.aspx)
   - You can use any version of VS (Community Edition is free).
   - Recommended packages for installation:  

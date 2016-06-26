@@ -19,9 +19,9 @@
   - Store the sources on the fastest disk as possible (e.g. fast SSD).
 
 #### Qt Dependencies
-
-- If you want to build the DolphinQt project, you should install the [Qt SDK]()
-- If you do not care about DolphinQt, you can just right click on the project and click "Unload Project".
+* If you want to build the DolphinQt project, you should get the required dependencies from a submodule provided for dolphin.  
+  +  In Team Explorer, go to Changes > Actions > Open Command Prompt and execute `git submodule update --init --recursive`. 
+* If you do not care about DolphinQt, you can just right click on the project and click "Unload Project".
 
 ### Building
 
@@ -31,7 +31,6 @@
 2. Select the target you'd like to build:  
   ![Target Example](https://raw.githubusercontent.com/wiki/dolphin-emu/dolphin/vs-target.png)
 3. Press F7 or choose Build > Build Solution from the menu bar. 
-
 
 ## Keeping up to date
 

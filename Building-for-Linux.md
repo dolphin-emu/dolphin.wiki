@@ -1,6 +1,6 @@
 ## Prerequisites
-- git
-- cmake
+- Git
+- CMake
 - Anything CMake reports to you during makefile generation
 
 ## Checkout Dolphin

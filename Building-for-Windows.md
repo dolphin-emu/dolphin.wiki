@@ -7,7 +7,7 @@
   - Recommended packages for installation:  
     ![Visual Studio Options](https://raw.githubusercontent.com/wiki/dolphin-emu/dolphin/vs-options.png)
 
-## Get & Build Dolphin
+## Get and Build Dolphin
 
 ### Cloning
 
@@ -32,7 +32,7 @@
   ![Target Example](https://raw.githubusercontent.com/wiki/dolphin-emu/dolphin/vs-target.png)
 3. Press F7 or choose Build > Build Solution from the menu bar. 
 
-## Keeping up to date
+## Keeping Up to Date
 
 1. Go to the Team Explorer window and choose Pull.  
   ![VS Pull Example](https://raw.githubusercontent.com/wiki/dolphin-emu/dolphin/vs-git-pull.png)

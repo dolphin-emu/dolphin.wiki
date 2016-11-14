@@ -1,5 +1,5 @@
 ## Linux and macOS
-Use -DENABLE_QT2 when calling cmake:  
+Use -DENABLE_QT2 when calling CMake:  
 `cmake .. -DENABLE_QT2=true`
 
 ## Windows

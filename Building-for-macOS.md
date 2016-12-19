@@ -7,7 +7,8 @@ You will need to install "Command Line Tools for Xcode". Installing Xcode itself
 
 ## Checkout and Compile Dolphin
 
-To checkout Dolphin's source: 
+To checkout Dolphin's source:
+
 ```bash
 git clone https://github.com/dolphin-emu/dolphin ~/dolphin-emu
 cd ~/dolphin-emu
@@ -16,6 +17,7 @@ cd ~/dolphin-emu
 To build with CMake (optionally verbose): Download and install [CMake](https://cmake.org/download/) if you don't have it.
 
 Then:
+
 ```bash
 mkdir -p build
 cd build

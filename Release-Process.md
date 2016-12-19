@@ -1,12 +1,10 @@
 ## Introduction
----
 
 Doing a Dolphin Release does require some steps, but if you know what to do it's fairly straightforward.
 
 Releases are supposed to be tagged on the "stable" branch. Whenever a major release is about to be released, the "master" branch needs to be merged into "stable". For hotfix releases, the important commits should be cherry-picked manually from master.
 
 ## Details
----
 
 1. Merge master into the 'stable' branch such that after merge "stable == master". All following steps refer to that branch.
 2. Switch the Dolphin i18n Bot to the 'stable' branch to make sure the stable release is being translated.

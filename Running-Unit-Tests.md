@@ -21,7 +21,7 @@ There are a few ways to run the tests:
   msbuild /v:m /m /p:Platform=x64 /p:Configuration=Release /p:RunUnitTests=true dolphin-emu.sln
   ```
 
-3. You can, of course, also go to the UnitTests build output directory and directly run the binary:
+3. You can also go to the UnitTests build output directory and directly run the binary:
 
   ```
   pushd Build\x64\Release\UnitTests\bin

@@ -1,8 +1,8 @@
 ## Prerequisites
 
 - Windows 7 or higher, 64-bit version
-- [Windows 10 SDK, version 10.0.10586.212](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive) (even if you don't have Windows 10) (Don't use a version newer than 10.0.10586.212, as Dolphin won't currently compile on them)
-- [Visual Studio 2015](https://www.visualstudio.com/downloads/)
+- [Windows 10 SDK, version 10.0.15063.0](https://developer.microsoft.com/en-us/windows/downloads/sdk-archive) (even if you don't have Windows 10)
+- [Visual Studio 2017](https://www.visualstudio.com/downloads/)
   - You can use any version of VS (Community Edition is free)
   - Recommended packages for installation:
     ![Visual Studio Options](https://raw.githubusercontent.com/wiki/dolphin-emu/dolphin/vs-options.png)

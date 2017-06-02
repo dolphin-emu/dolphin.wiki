@@ -12,7 +12,7 @@ For tests that can compare Dolphin to actual hardware, see the [hwtests reposito
 The UnitTests project is compiled as part of the normal build on Windows.
 There are a few ways to run the tests:
 
-1. Using the [GoogleTest Runner](https://marketplace.visualstudio.com/items?itemName=markusl0.GoogleTestRunner) extension for Visual Studio in order to integrate tests into the Test Explorer. This requires a version of Visual Studio that supports the use of extensions.
+1. Use the [Test Adapter for Google Test](https://marketplace.visualstudio.com/items?itemName=VisualCPPTeam.TestAdapterforGoogleTest) extension for Visual Studio in order to integrate tests into the Test Explorer.
 
 2. Invoking execution via msbuild with the `RunUnitTests` property, for example:
 

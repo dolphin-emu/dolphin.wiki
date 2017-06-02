@@ -5,7 +5,7 @@ Use -DENABLE_QT2 when calling CMake:
 
 ## Windows
 
-Build the DolphinQt2 project in Visual Studio.
+Build the DolphinQt2 project in Visual Studio. See [[Building for Windows]]
 
 ## Notes
 

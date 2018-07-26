@@ -1,4 +1,4 @@
-As of Dolphin 5.0-8279, Qt is the only GUI available for desktop platforms.
+As of [Dolphin 5.0-8279](https://dolphin-emu.org/download/dev/e22c5333ab50c3e84774ce831eaeba48bcea5901/), Qt is the only GUI available for desktop platforms.
 
 ## Notes
 

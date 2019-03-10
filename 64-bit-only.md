@@ -1,1 +1,0 @@
-32 bit computers and laptops no longer work anymore as they are hard to develop for.

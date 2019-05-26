@@ -5,7 +5,7 @@
   * [Windows](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Windows)
   * [macOS](https://github.com/dolphin-emu/dolphin/wiki/Building-for-macOS)
   * [OpenBSD](https://github.com/dolphin-emu/dolphin/wiki/Building-for-OpenBSD)
-  * [Building With Qt](https://github.com/dolphin-emu/dolphin/wiki/Building-With-Qt)
+  * [Building with Qt](https://github.com/dolphin-emu/dolphin/wiki/Building-With-Qt)
 
 * Feature explanations
   * [FIFO Player Overview](https://github.com/dolphin-emu/dolphin/wiki/FIFO-Player-Overview)
@@ -17,7 +17,7 @@
   * [About Dolphin's CI Bot](https://github.com/dolphin-emu/dolphin/wiki/About-Dolphin's-CI-Bot)
   * [Buildbot Overview](https://github.com/dolphin-emu/dolphin/wiki/Buildbot-Overview)
   * [Release Process](https://github.com/dolphin-emu/dolphin/wiki/Release-Process)
-  * [Auto update intervals](https://github.com/dolphin-emu/dolphin/wiki/Auto-update-internals)
+  * [Auto Update Intervals](https://github.com/dolphin-emu/dolphin/wiki/Auto-update-internals)
 
 * Reference
   * [Zelda Microcode](https://github.com/dolphin-emu/dolphin/wiki/Zelda-Microcode)

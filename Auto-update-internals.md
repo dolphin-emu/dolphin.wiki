@@ -1,7 +1,3 @@
-**Warning**: this feature has not been completely implemented in Dolphin yet.
-
-Dolphin will soon support an auto-update mechanism. We target Windows first, MacOS will come next. For Linux and Android we'll continue relying on platform mechanisms (package manager, Play Store), but hopefully following the same update tracks we'll be providing through auto-update.
-
 This wiki page documents how the auto-update system works.
 
 ## Update tracks

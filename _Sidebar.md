@@ -17,7 +17,7 @@
   * [About Dolphin's CI Bot](https://github.com/dolphin-emu/dolphin/wiki/About-Dolphin's-CI-Bot)
   * [Buildbot Overview](https://github.com/dolphin-emu/dolphin/wiki/Buildbot-Overview)
   * [Release Process](https://github.com/dolphin-emu/dolphin/wiki/Release-Process)
-  * [Auto Update Intervals](https://github.com/dolphin-emu/dolphin/wiki/Auto-update-internals)
+  * [Auto Update Internals](https://github.com/dolphin-emu/dolphin/wiki/Auto-update-internals)
 
 * Reference
   * [Zelda Microcode](https://github.com/dolphin-emu/dolphin/wiki/Zelda-Microcode)

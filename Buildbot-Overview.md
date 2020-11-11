@@ -22,6 +22,6 @@ To override the `try_builders` setting use one or more `--builder` parameters.
 ## Links
 
 - [Dolphin Buildbot](https://buildbot.dolphin-emu.org/)
-- [Waterfall view of recent builds](https://buildbot.dolphin-emu.org/waterfall)
+- [Waterfall view of recent builds](https://buildbot.dolphin-emu.org/#/waterfall)
 - [Directory with built packages](https://dl.dolphin-emu.org/wips/)
-- [Buildbot homepage](http://buildbot.net/)
+- [Buildbot homepage](https://buildbot.net/)

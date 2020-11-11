@@ -4,11 +4,9 @@
 * CMake, version 3.10 or newer for Dolphin 5.0-10149 and newer.
 * C++ compiler, with C++17 support (e.g. GCC 7+, Clang 5+) for Dolphin 5.0-10149 and newer.
 
-## Dependencies
+## Additional Dependencies Examples
 
-### Common
-
-### Ubuntu/Kubuntu 20.04+ for Dolphin versions ~5.0-13001 or newer
+### For Ubuntu 20.04+ with Dolphin versions ~5.0-13001 or newer
 * ffmpeg
 * libavcodec-dev 
 * libavformat-dev 

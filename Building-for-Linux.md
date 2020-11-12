@@ -12,7 +12,7 @@
 * libavformat-dev 
 * libavutil-dev 
 * libswscale-dev
-* ibevdev-dev 
+* libevdev-dev 
 * libudev-dev 
 * libxrandr-dev 
 * libxi-dev 

@@ -18,6 +18,7 @@
   * [Buildbot Overview](https://github.com/dolphin-emu/dolphin/wiki/Buildbot-Overview)
   * [Release Process](https://github.com/dolphin-emu/dolphin/wiki/Release-Process)
   * [Auto Update Internals](https://github.com/dolphin-emu/dolphin/wiki/Auto-update-internals)
+  * [Who Can Access What?](https://github.com/dolphin-emu/dolphin/wiki/Infrastructure-Access)
 
 * Reference
   * [Zelda Microcode](https://github.com/dolphin-emu/dolphin/wiki/Zelda-Microcode)

@@ -61,6 +61,16 @@ This page documents where Dolphin's infrastructure components run, who can acces
 - **Admin**: delroth
 - **Users**: JosJuice, delroth
 
+## Administrative
+
+### Money Accounting Spreadsheet
+
+- **Maintainer**: delroth
+
+### Bank Account
+
+- **Nobody can currently access it.** Armada needs to figure out how we can resolve this.
+
 ## Other
 
 ### Transifex

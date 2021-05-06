@@ -20,7 +20,7 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 ### Wiki
 
-- **Wiki admins**: ...
+- **Wiki admins**: Kolano, delroth, MayImilae, No cluez, Parlane, *LobStoR*, *Mbc07* ([list](https://wiki.dolphin-emu.org/index.php?title=Special:ListUsers&group=sysop))
 - **Server admin**: delroth
 
 ### Twitter

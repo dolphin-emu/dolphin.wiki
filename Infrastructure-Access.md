@@ -56,6 +56,11 @@ This page documents where Dolphin's infrastructure components run, who can acces
 - **Debian buildworker**: degasus
 - **Ubuntu buildworker**: delroth, leoetlino
 
+### Google Play Console (Android)
+
+- **Admin**: delroth
+- **Users**: JosJuice, delroth
+
 ## Other
 
 ### Transifex

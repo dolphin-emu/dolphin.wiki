@@ -6,52 +6,52 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 ### Website Content (blog, guides)
 
-**Writers**: JMC47, MayImilae
+- **Writers**: JMC47, MayImilae
 
 ### Website (misc)
 
-**Website dev**: delroth
-**Server admin**: delroth
+- **Website dev**: delroth
+- **Server admin**: delroth
 
 ### Forums
 
-**Forum admins**: ..., delroth
-**Server admin**: delroth
+- **Forum admins**: ..., delroth
+- **Server admin**: delroth
 
 ### Wiki
 
-**Wiki admins**: ...
-**Server admin**: delroth
+- **Wiki admins**: ...
+- **Server admin**: delroth
 
 ### Twitter
 
-**Account holders**: ...
+- **Account holders**: ...
 
 ## Developer Facing
 
 ### Bug Tracker
 
-**Redmine admins**: ...
-**Server admin**: delroth
+- **Redmine admins**: ...
+- **Server admin**: delroth
 
 ### GitHub
 
-**Org admins**: delroth
+- **Org admins**: delroth
 
 ### IRC
 
-**Channel owners**: ...
-**Channel operators**: ...
+- **Channel owners**: ...
+- **Channel operators**: ...
 
 ### FifoCI
 
-**DFF uploaders**: JMC47
-**Server admin**: delroth
+- **DFF uploaders**: JMC47
+- **Server admin**: delroth
 
 ### Buildbot
 
-**Buildmaster admin**: delroth
-**Windows buildworker**: delroth, shuffle2
-**MacOS buildworker**: delroth
-**Debian buildworker**: degasus
-**Ubuntu buildworker**: delroth
+- **Buildmaster admin**: delroth
+- **Windows buildworker**: delroth, shuffle2
+- **MacOS buildworker**: delroth
+- **Debian buildworker**: degasus
+- **Ubuntu buildworker**: delroth

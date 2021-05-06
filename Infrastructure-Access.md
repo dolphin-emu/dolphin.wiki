@@ -51,7 +51,7 @@ This page documents where Dolphin's infrastructure components run, who can acces
 ### Buildbot
 
 - **Buildmaster admin**: delroth
-- **Windows buildworker**: delroth, shuffle2
+- **Windows buildworker**: delroth, shuffle2, leoetlino
 - **MacOS buildworker**: delroth
 - **Debian buildworker**: degasus
-- **Ubuntu buildworker**: delroth
+- **Ubuntu buildworker**: delroth, leoetlino

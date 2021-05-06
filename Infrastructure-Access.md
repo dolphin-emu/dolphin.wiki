@@ -71,6 +71,10 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 - **Nobody can currently access it.** Armada needs to figure out how we can resolve this.
 
+### Adsense Account
+
+- **Admin**: delroth
+
 ## Other
 
 ### Transifex

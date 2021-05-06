@@ -55,3 +55,9 @@ This page documents where Dolphin's infrastructure components run, who can acces
 - **MacOS buildworker**: delroth
 - **Debian buildworker**: degasus
 - **Ubuntu buildworker**: delroth, leoetlino
+
+## Other
+
+### Transifex
+
+- **Project maintainers**: JosJuice, delroth, Parlane, glennricster

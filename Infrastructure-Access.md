@@ -31,7 +31,7 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 ### Bug Tracker
 
-- **Redmine admins**: ...
+- **Redmine admins**: Armada, delroth, flacs, Helios, JayFoxRox, JMC4789, JosJuice, Lioncash, MayImilae, skidau, Sonicadvance1 (Managers; [see project page for developers](https://bugs.dolphin-emu.org/projects/emulator))
 - **Server admin**: delroth
 
 ### GitHub

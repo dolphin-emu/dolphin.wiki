@@ -1,6 +1,6 @@
 ## Minimum macOS
 
-macOS Sierra (10.12) or newer is required to build Dolphin.
+macOS Sierra (10.12) or newer is required to build Dolphin. 
 
 ## Install Xcode
 
@@ -11,6 +11,8 @@ After Xcode has been downloaded and installed, the active developer directory mu
 ```bash
 sudo xcode-select -s /path/to/Xcode.app/Contents/Developer
 ```
+
+**Note:** Make sure you have the correct version of Xcode installed with the macOS SDK for your OS version. Specifically, macOS 10.13 runs up to Xcode 10, and Xcode 10 only has the macOS 14 SDK. You can download other versions of Xcode and extract the macOS SDK to add to your existing Xcode installation if needed.
 
 ## Install Qt
 
@@ -34,12 +36,18 @@ To checkout Dolphin's source:
 
 ```bash
 git clone https://github.com/dolphin-emu/dolphin ~/dolphin-emu
-cd ~/dolphin-emu
+cd ./dolphin-emu
 ```
 
-To build with CMake (optionally verbose): Download and install [CMake](https://cmake.org/download/) if you don't have it.
+Pull the git submodules (required for mGBA integration)
 
-Then:
+```bash
+git submodule update --init
+```
+
+Download and install [CMake](https://cmake.org/download/) if you don't have it.
+
+To build with CMake (optionally verbose): 
 
 ```bash
 mkdir -p build
@@ -51,11 +59,17 @@ make
 #### CMake Notes
 
 The `-j` option can be passed to `make` in order to compile multiple objects at once.
-A good rule of thumb is number of CPU cores plus one. For example, on a quad core CPU `make -j5` would be a good choice.
+A good rule of thumb is number of CPU cores plus one. For example, on a quad core CPU `make -j5` would be a good choice. To use all threads available, run `make -j$(nproc)`.
 
 You can execute `cmake -L` to view the options that Dolphin's CMake environment supports, as well as their current and possible settings.
 
 If you have any problems compiling, use the verbose option (`make VERBOSE=1`) to give more detail. If you report a problem, at a minimum include the last screen-full of lines.
+
+To have CMake specify a macOS SDK, add the following flags when calling CMake. Replace 10.XX with the macOS version number. The default location for Xcode to store the macOS SDK is: `/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/`
+
+```
+-DCMAKE_OSX_SYSROOT=<path_to_SDK>/MacOSX10.XX.sdk/ -DCMAKE_OSX_DEPLOYMENT_TARGET=10.XX
+```
 
 ## Optional: Ninja
 
@@ -70,12 +84,23 @@ To fix this, pass to CMake:
 -DCMAKE_CXX_FLAGS="-Xclang -fcolor-diagnostics"
 ```
 
+## Running Dolphin
+
+After Dolphin is compiled, the .app bundle will be located at  `dolphin-emu/build/Binaries/Dolphin.app`. This can be copied to Applications if desired.
+
+Or to run directly from the build folder:
+
+```bash
+open ./dolphin-emu/build/Binaries/Dolphin.app
+```
+
 ## Keeping Up to Date
 
 All you need to do to update to the latest Dolphin revision is the following:
 
 ```bash
-cd ~/dolphin-emu/build
-git pull
-make && open Binaries/*
+cd ./dolphin-emu
+git pull origin
+cd build
+cmake .. && make
 ```

@@ -46,6 +46,9 @@ You can reinstall them after Dolphin builds successfully if you like.
 4. `cp -r ../Data/Sys/ Binaries/`
 5. `touch Binaries/portable.txt`
 
+### Distributable .deb Package
+https://github.com/dolphin-emu/dolphin/pull/10170
+
 ## Externally Managed Packages
 On some distributions of Linux, package maintainers provide unmodified builds of Dolphin. These are listed below:
 

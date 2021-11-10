@@ -50,11 +50,12 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 ### Buildbot
 
-- **Buildmaster admin**: delroth
+- **Buildmaster**: delroth (admin), leoetlino
 - **Windows buildworker**: delroth, shuffle2, leoetlino
 - **MacOS buildworker**: delroth
 - **Debian buildworker**: degasus
 - **Ubuntu buildworker**: delroth, leoetlino
+- **FreeBSD buildworker**: endrift
 
 ### Google Play Console (Android)
 

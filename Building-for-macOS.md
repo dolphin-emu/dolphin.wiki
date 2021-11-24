@@ -1,6 +1,6 @@
 ## Minimum macOS
 
-macOS Sierra (10.12) or newer is required to build Dolphin. 
+macOS High Sierra (10.13) or higher is required to build Dolphin. 
 
 ## Install Xcode
 

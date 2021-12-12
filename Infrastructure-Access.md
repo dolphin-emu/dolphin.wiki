@@ -54,13 +54,14 @@ This page documents where Dolphin's infrastructure components run, who can acces
 - **Windows buildworker**: delroth, shuffle2, leoetlino
 - **Universal MacOS buildworker**: delroth, Skyler
 - **Debian buildworker**: degasus
-- **Ubuntu buildworker**: delroth, leoetlino
+- **Ubuntu buildworker**: delroth, JosJuice, leoetlino
 - **FreeBSD buildworker**: endrift
 
-### Google Play Console (Android)
+### Android
 
-- **Admin**: delroth
-- **Users**: JosJuice, delroth
+- **Google Play Console Admin**: delroth
+- **Google Play Console Users**: JosJuice, delroth
+- **Android updater**: delroth, leoetlino
 
 ## Administrative
 

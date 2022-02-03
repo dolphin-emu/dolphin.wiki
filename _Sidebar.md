@@ -12,6 +12,7 @@
   * [Running Unit Tests](https://github.com/dolphin-emu/dolphin/wiki/Running-Unit-Tests)
   * [IOS Overview](https://github.com/dolphin-emu/dolphin/wiki/IOS-Overview)
   * [Post Processing Shaders](https://github.com/dolphin-emu/dolphin/wiki/Post-Processing-Shaders)
+  * [Sys and User Folders](https://github.com/dolphin-emu/dolphin/wiki/User-and-Data-Folders)
 
 * Dolphin Infrastructure
   * [About Dolphin's CI Bot](https://github.com/dolphin-emu/dolphin/wiki/About-Dolphin's-CI-Bot)

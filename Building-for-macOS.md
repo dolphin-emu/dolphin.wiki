@@ -36,7 +36,7 @@ To checkout Dolphin's source:
 
 ```bash
 git clone https://github.com/dolphin-emu/dolphin ~/dolphin-emu
-cd ./dolphin-emu
+cd ~/dolphin-emu
 ```
 
 Pull the git submodules (required for mGBA integration)

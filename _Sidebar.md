@@ -5,7 +5,6 @@
   * [Windows](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Windows)
   * [macOS](https://github.com/dolphin-emu/dolphin/wiki/Building-for-macOS)
   * [OpenBSD](https://github.com/dolphin-emu/dolphin/wiki/Building-for-OpenBSD)
-  * [Building with Qt](https://github.com/dolphin-emu/dolphin/wiki/Building-With-Qt)
 
 * Feature explanations
   * [FIFO Player Overview](https://github.com/dolphin-emu/dolphin/wiki/FIFO-Player-Overview)

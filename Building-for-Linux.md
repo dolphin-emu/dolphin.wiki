@@ -80,7 +80,7 @@ On some distributions of Linux, package maintainers provide unmodified builds of
 - [Ubuntu](https://launchpad.net/~dolphin-emu/+archive/ubuntu/ppa) **as of the time of this writing, 16.04 and 18.04 only for whatever reason**
 - [Debian](https://packages.debian.org/buster/games/dolphin-emu) **uses a highly outdated 5-year-old build**
 - [Arch Linux](https://aur.archlinux.org/packages/dolphin-emu-git/)
-- [Fedora](https://apps.fedoraproject.org/packages/dolphin-emu) **Follows the latest beta version but isn't quite always caught up with the most recent**
+- [Fedora](https://packages.fedoraproject.org/pkgs/dolphin-emu/dolphin-emu/) **Follows the latest beta version but isn't quite always caught up with the most recent**
 - [OpenSUSE](https://software.opensuse.org/package/dolphin-emu)
 - [Gentoo](https://packages.gentoo.org/packages/games-emulation/dolphin)
 - [Flatpak](https://flathub.org/apps/details/org.DolphinEmu.dolphin-emu) **updated with latest "beta" versions**

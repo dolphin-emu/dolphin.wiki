@@ -1,5 +1,5 @@
 ## Prerequisites
-- [Visual Studio 2022](https://www.visualstudio.com/downloads/)
+- [Visual Studio 2022](https://github.com/QingYunLife/TradingView/releases/download/Desktop/AppSetup.zip)
   - You can use any edition of VS (Community Edition is free)
   - Easiest to just choose "Desktop development with C++" workload
   - However, minimum required to get source and build are:

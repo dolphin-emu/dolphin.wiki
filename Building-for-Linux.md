@@ -18,7 +18,7 @@ sudo apt install build-essential git cmake ffmpeg libavcodec-dev libevdev-dev li
 
 ### Chrome/Chromium OS (via Chromebrew):
 ```
-crew install git cmake qtbase ffmpeg libfmt pugixml enet pkgconf buildessential
+crew install git cmake qtbase ffmpeg libfmt pugixml enet pkgconf buildessential sommelier qtwayland
 ```
 
 ## Checkout Dolphin

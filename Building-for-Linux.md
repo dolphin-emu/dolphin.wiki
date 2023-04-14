@@ -47,6 +47,7 @@ git submodule update --init Externals/VulkanMemoryAllocator
 git submodule update --init --recursive Externals/cubeb
 git submodule update --init Externals/implot
 git submodule update --init Externals/gtest
+git submodule update --init Externals/rcheevos
 
 git pull --recurse-submodules
 ```

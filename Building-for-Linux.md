@@ -49,7 +49,7 @@ Externals/cubeb \
 Externals/implot \
 Externals/gtest \
 Externals/rcheevos \
-
+Externals/fmt \
 && git pull --recurse-submodules
 ```
 

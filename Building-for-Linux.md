@@ -50,6 +50,7 @@ Externals/implot \
 Externals/gtest \
 Externals/rcheevos \
 Externals/fmt \
+Externals/lz4 \
 && git pull --recurse-submodules
 ```
 

@@ -53,7 +53,7 @@ This page documents where Dolphin's infrastructure components run, who can acces
 - **Buildmaster**: delroth (admin), leoetlino
 - **Windows buildworker**: delroth, shuffle2, leoetlino
 - **Universal MacOS buildworker**: delroth, Skyler
-- **Debian buildworker**: degasus
+- **Debian buildworker**: degasus, flacs
 - **Ubuntu buildworker**: delroth, JosJuice, leoetlino
 - **FreeBSD buildworker**: endrift
 

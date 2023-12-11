@@ -52,6 +52,7 @@ Externals/rcheevos \
 Externals/fmt \
 Externals/lz4 \
 Externals/xxhash \
+Externals/enet \
 && git pull --recurse-submodules
 ```
 

@@ -53,6 +53,7 @@ Externals/fmt \
 Externals/lz4 \
 Externals/xxhash \
 Externals/enet \
+Externals/SDL \
 && git pull --recurse-submodules
 ```
 

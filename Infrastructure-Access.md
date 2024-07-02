@@ -10,18 +10,18 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 ### Website (misc)
 
-- **Website dev**: delroth
-- **Server admin**: delroth
+- **Website dev**: OatmealDome
+- **Server admin**: OatmealDome
 
 ### Forums
 
-- **Forum admins**: ..., delroth
-- **Server admin**: delroth
+- **Forum admins**: MayImilae, OatmealDome
+- **Server admin**: OatmealDome
 
 ### Wiki
 
 - **Wiki admins**: Kolano, delroth, MayImilae, No cluez (aka neobrain), Parlane, *LobStoR*, *Mbc07* ([list](https://wiki.dolphin-emu.org/index.php?title=Special:ListUsers&group=sysop))
-- **Server admin**: delroth
+- **Server admin**: OatmealDome
 
 ### Twitter
 
@@ -32,11 +32,11 @@ This page documents where Dolphin's infrastructure components run, who can acces
 ### Bug Tracker
 
 - **Redmine admins**: Armada, delroth, flacs, Helios, JayFoxRox, JMC4789, JosJuice, Lioncash, MayImilae, skidau, Sonicadvance1 (Managers; [see project page for developers](https://bugs.dolphin-emu.org/projects/emulator))
-- **Server admin**: delroth
+- **Server admin**: OatmealDome
 
 ### GitHub
 
-- **Org admins** ([list](https://github.com/orgs/dolphin-emu/people?query=role%3Aowner)): degasus, delroth, hrydgard, Lioncash, neobrain, Parlane, skidau.
+- **Org admins** ([list](https://github.com/orgs/dolphin-emu/people?query=role%3Aowner)): degasus, delroth, hrydgard, Lioncash, neobrain, Parlane, skidau, OatmealDome.
 
 ### IRC
 
@@ -46,36 +46,36 @@ This page documents where Dolphin's infrastructure components run, who can acces
 ### FifoCI
 
 - **DFF uploaders**: JMC47
-- **Server admin**: delroth
+- **Server admin**: OatmealDome
 
 ### Buildbot
 
-- **Buildmaster**: delroth (admin), leoetlino
-- **Windows buildworker**: delroth, shuffle2, leoetlino
-- **Universal MacOS buildworker**: delroth, Skyler
-- **Debian buildworker**: degasus, flacs
-- **Ubuntu buildworker**: delroth, JosJuice, leoetlino
+- **Buildmaster**: OatmealDome (admin), leoetlino
+- **Windows buildworker**: OatmealDome, shuffle2, leoetlino
+- **Universal MacOS buildworker**: OatmealDome, Skyler
+- **Debian buildworker**: OatmealDome
+- **Ubuntu + Android buildworker**: OatmealDome
 - **FreeBSD buildworker**: endrift
 
 ### Android
 
-- **Google Play Console Admin**: delroth
+- **Google Play Console Admin**: OatmealDome, JosJuice
 - **Google Play Console Users**: JosJuice, delroth
-- **Android updater**: delroth, leoetlino
+- **Android updater**: OatmealDome, leoetlino
 
 ## Administrative
 
 ### Money Accounting Spreadsheet
 
-- **Maintainer**: delroth
+- **Maintainer**: JosJuice
 
 ### Bank Account
 
-- **Nobody can currently access it.** Armada needs to figure out how we can resolve this.
+- Armada(?)
 
 ### Adsense Account
 
-- **Admin**: delroth
+- **Admin**: OatmealDome, JosJuice
 
 ## Other
 

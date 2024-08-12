@@ -78,7 +78,7 @@ mkdir build && cd build
 
 cmake .. -DLINUX_LOCAL_DEV=true
 
-cd.. && make -j$(nproc)
+make -j$(nproc)
 
 cp -r ../Data/Sys/ Binaries/
 

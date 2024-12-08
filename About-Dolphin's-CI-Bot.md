@@ -1,4 +1,4 @@
-@dolphin-emu-bot, aka irrawaddy, aka [Dolphin Central](https://github.com/dolphin-emu/sadm/tree/master/central) is a piece of software that controls interaction between our CI system (Buildbot) and GitHub.
+@dolphin-emu-bot, aka irrawaddy, aka [Dolphin Central](https://github.com/dolphin-emu/central) is a piece of software that controls interaction between our CI system (Buildbot) and GitHub.
 
 ## What Does It Do?
 

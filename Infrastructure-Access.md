@@ -36,7 +36,7 @@ This page documents where Dolphin's infrastructure components run, who can acces
 
 ### GitHub
 
-- **Org admins** ([list](https://github.com/orgs/dolphin-emu/people?query=role%3Aowner)): degasus, delroth, hrydgard, Lioncash, neobrain, Parlane, skidau, OatmealDome.
+- **Org admins** ([list](https://github.com/orgs/dolphin-emu/people?query=role%3Aowner "List of organization members with \"owner\" role (must be an organization member to view)")): degasus, delroth, hrydgard, Lioncash, neobrain, Parlane, skidau, OatmealDome.
 
 ### IRC
 

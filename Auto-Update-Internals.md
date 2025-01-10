@@ -2,7 +2,7 @@ This wiki page documents how the auto-update system works.
 
 ## Update tracks
 
-We will originally support 3 update tracks that users can choose from:
+We support 2 different update tracks that users can choose from:
 
 * **Releases**: updates every few months synced with progress reports (internally known as `beta`).
 * **Dev**: updates on every single change pushed to `dolphin-emu.org`.

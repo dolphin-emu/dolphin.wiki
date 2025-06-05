@@ -30,4 +30,3 @@ Releases can only be created by [core developers](https://github.com/orgs/dolphi
 11. Push the new release to the `beta` update track through the `Update Tracks` interface on the dolphin-emu.org admin panel.
 12. If this is a regular release, merge the release branch back into `master`: `git checkout master`, `git merge --no-ff <branch name>`.
     * `--no-ff` is important, as we require a merge commit.
-13. If this is a hotfix release, cherry pick the version constants commit made in step 4 into `master`.

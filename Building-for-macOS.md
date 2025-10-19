@@ -1,3 +1,6 @@
+> [!TIP]
+> These docs are rather outdated; it is best to read the Linux version of the docs and adapt them to macOS as you read them in real time.
+
 ## Minimum macOS
 
 macOS Catalina (10.15) or higher is required to build Dolphin. 
@@ -22,8 +25,10 @@ The offline installer can be found here. https://www.qt.io/offline-installers
 
 When it comes to selecting components to install, select the Qt prebuilt components for MacOS.
 
+<!-- 
 > [!NOTE]
 > Starting version 5.15, you must build Qt from source.[^1]
+-->
 
 [^1]: https://web.archive.org/save/https://download.qt.io/archive/qt/5.15/5.15.0/OFFLINE_README.txt
 

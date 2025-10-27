@@ -65,6 +65,13 @@ Libraries will silently fall back to their vendored counterpart if they cannot b
 
 #### Debian / Ubuntu
 
+Ubuntu users of versions prior to 25.04 may need alternative sources to meet minimum version requirements:
+
+- SDL: [PPA](https://launchpad.net/~hrzhu/+archive/ubuntu/sdl3-backport) OR `-DUSE_SYSTEM_SDL=OFF`
+- FMT: [PPA](https://launchpad.net/~trldp/+archive/ubuntu/libfmt) OR `-DUSE_SYSTEM_FMT=OFF`
+- ENET: `-DUSE_SYSTEM_ENET=OFF`
+- ZLIB: `-DUSE_SYSTEM_ZLIB=OFF`
+
 CMake Flags: `-DUSE_SYSTEM_MINIZIP-NG=OFF -DUSE_SYSTEM_SFML=OFF -DUSE_SYSTEM_MBEDTLS=OFF -DUSE_SYSTEM_LIBMGBA=OFF`
 
 <details>

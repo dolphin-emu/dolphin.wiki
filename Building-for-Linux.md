@@ -47,7 +47,7 @@ Libraries will silently fall back to their vendored counterpart if they cannot b
 |  **libudev**   |    ⬜    |              | Only optional if `-DENABLE_HWDB=OFF` and `DENABLE_EVDEV=OFF` are set. | `libudev-dev` or `libeudev-dev`                                                                            | `systemd-devel`                                                                                                            | `systemd-libs`                                                       | `eudev-dev`                                                                                                               |
 |  **libevdev**  |    ⬜    |              | Only optional if `-DENABLE_EVDEV=OFF` is set.                         | `libevdev-dev`                                                                                             | `libevdev-devel`                                                                                                           | `libevdev`                                                           | `libevdev-dev`                                                                                                            |
 |    **SDL**     |    ✅    |   >=3.2.0    | Disable with `-DENABLE_SDL=OFF`.                                      | `libsdl3-dev`                                                                                              | `SDL3-devel`                                                                                                               | `sdl3`                                                               | `sdl3-dev`                                                                                                                |
-|   **cubeb**    |    ✅    |              | Disable with `-DENABLE_CUBEB=OFF`.                                    | `libcubeb-dev`                                                                                             | `cubeb-devel`                                                                                                              | `cubeb` (Only in AUR)                                                | Not in the repos                                                                                                          |
+|   **cubeb**    |    ✅    |              | Disable with `-DENABLE_CUBEB=OFF`.                                    | `libcubeb-dev`                                                                                             | `cubeb-devel`                                                                                                              | Not in the repos. AUR: `cubeb` OR `cubeb-git`                        | Not in the repos                                                                                                          |
 |    **SFML**    |    ✅    |    >=3.0     |                                                                       | `libsfml-dev` Version 3.x currently not available on [Debian](https://packages.debian.org/libsfml-dev).    | ~~`SFML-devel`~~ Version 3.x [currently not available](https://bugzilla.redhat.com/show_bug.cgi?id=2312363)                | `sfml`                                                               | ~~`sfml-dev`~~ Version 3.x [Currently not available](https://gitlab.alpinelinux.org/alpine/aports/-/merge_requests/85247) |
 | **miniupnpc**  |    ✅    |    >=1.6     | Disable with `-DUSE_UPNP=OFF`.                                        | `libminiupnpc-dev`                                                                                         | `miniupnpc-devel`                                                                                                          | `miniupnpc`                                                          | `miniupnpc-dev`                                                                                                           |
 |  **mbedtls**   |    ✅    | >=2.0, <=3.0 |                                                                       | ~~`libmbedtls-dev`~~ MbedTLS 2.x is no longer shipped from Debian Trixie forward and Ubuntu 25.04 forward. | ~~`mbedtls-devel`~~ MbedTLS 2.x is no longer shipped from Fedora 42 forward.                                               | `mbedtls2`                                                           | `mbedtls2-dev`                                                                                                            |
@@ -276,7 +276,9 @@ dnf install \
 
 #### Arch
 
-CMake Flags: `-DUSE_SYSTEM_CUBEB=OFF -DUSE_SYSTEM_LIBMGBA=OFF`
+If you are not using Cubeb from the AUR, you will need to add `-DUSE_SYSTEM_CUBEB=OFF` to the CMake flags.
+
+CMake Flags: `-DUSE_SYSTEM_LIBMGBA=OFF`
 
 <details>
 
@@ -330,8 +332,7 @@ pacman -Syu \
     # spng
     libspng \
     # cubeb
-    ## cubeb \
-    ## Currently only in the AUR
+    ## Currently only in the AUR as `cubeb` or `cubeb-git`
     # libusb
     libusb \
     # SFML

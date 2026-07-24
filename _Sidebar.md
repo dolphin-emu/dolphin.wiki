@@ -1,6 +1,9 @@
 [Dolphin GitHub Wiki](https://github.com/dolphin-emu/dolphin/wiki)
 
+* [Cloning](https://github.com/dolphin-emu/dolphin/wiki/Cloning)
+
 * Building
+  * [Using CMake](https://github.com/dolphin-emu/dolphin/wiki/Building-with-CMake)
   * [Linux](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Linux)
   * [Windows](https://github.com/dolphin-emu/dolphin/wiki/Building-for-Windows)
   * [macOS](https://github.com/dolphin-emu/dolphin/wiki/Building-for-macOS)

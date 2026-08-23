@@ -82,7 +82,7 @@ cmake --build build/release/x64 --target dolphin-emu
 CMake workflows are provided for common build and configuration tasks. You can use these workflows to simplify the build process, but they can not accept extra options like the configure and build presets can. For example, to configure and build a release version with Ninja:
 
 ```sh
-cmake --workflow --preset ninja-release-x64
+cmake --workflow ninja-release-x64
 ```
 
 ## Cross-compilation

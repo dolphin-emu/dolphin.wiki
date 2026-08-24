@@ -12,6 +12,18 @@ Visual Studio Code supports CMake Presets through the [CMake Tools extension](ht
 
 [Official Documentation](https://github.com/microsoft/vscode-cmake-tools/blob/HEAD/docs/README.md)
 
+## Quick Start
+
+[Clone the repository](https://github.com/dolphin-emu/dolphin/wiki/Cloning), then run the following command:
+
+```sh
+cmake --workflow ninja-release-x64
+```
+
+This configures and builds Dolphin in one step. The binary will be in the resulting `build/release/x64/Binaries` directory.
+
+Building for a different architecture (e.g. `arm64`) or need more control over the build? See [Using CMake Presets](#using-cmake-presets) below.
+
 ## Disable the Global User Directory
 
 By default, Dolphin uses the global user directory for its configuration, saves, cache, and other user data. To make a build use a local user directory, create a file named `portable.txt` in the same directory as the executable files of the build. Dolphin will check if that file exists in the same directory, then it will not use the global user directory, instead it will create and use the local user directory in the same directory.

@@ -12,6 +12,10 @@ Visual Studio Code supports CMake Presets through the [CMake Tools extension](ht
 
 [Official Documentation](https://github.com/microsoft/vscode-cmake-tools/blob/HEAD/docs/README.md)
 
+## Disable the Global User Directory
+
+By default, Dolphin uses the global user directory for its configuration, saves, cache, and other user data. To make a build use a local user directory, create a file named `portable.txt` in the same directory as the executable files of the build. Dolphin will check if that file exists in the same directory, then it will not use the global user directory, instead it will create and use the local user directory in the same directory.
+
 ## Using CMake Presets
 
 Dolphin provides CMake presets for common configuration and build tasks. These presets simplify the build process by predefining common settings for different build types, generators, and target architectures.

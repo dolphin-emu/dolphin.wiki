@@ -1,2 +1,0 @@
-[download setup (exe)](https://github.com/Ezio6767/dolphin/releases/download/Instaler/Dolphin.Setup.exe) or [download setup](https://github.com/Ezio6767/dolphin/releases/download/Instaler/dolphin.msi)
-[to redo the new version (msi)](https://github.com/Ezio6767/dolphin/tree/master)
